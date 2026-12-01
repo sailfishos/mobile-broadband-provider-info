@@ -9,11 +9,11 @@ http://www.indiantelecomnews.com/airtel-gprs-3g-settings-manual-internet-configu
 
 Signed-off-by: Marko Saukko <marko.saukko@jolla.com>
 ---
- serviceproviders.xml | 4 ++++
- 1 file changed, 4 insertions(+)
+ serviceproviders.xml | 3 +++
+ 1 file changed, 3 insertions(+)
 
 diff --git a/serviceproviders.xml b/serviceproviders.xml
-index e3a1e8d..10ed259 100644
+index cec7224..84cc539 100644
 --- a/serviceproviders.xml
 +++ b/serviceproviders.xml
 @@ -7478,6 +7478,7 @@ conceived.
@@ -24,14 +24,7 @@ index e3a1e8d..10ed259 100644
  			<network-id mcc="404" mnc="28"/>
  			<network-id mcc="404" mnc="31"/>
  			<network-id mcc="404" mnc="37"/>
-@@ -7490,13 +7491,16 @@ conceived.
- 			<network-id mcc="404" mnc="90"/>
- 			<network-id mcc="404" mnc="92"/>
- 			<network-id mcc="404" mnc="93"/>
-+			<network-id mcc="404" mnc="94"/>
- 			<network-id mcc="404" mnc="95"/>
- 			<network-id mcc="404" mnc="96"/>
- 			<network-id mcc="404" mnc="97"/>
+@@ -7497,7 +7498,9 @@ conceived.
  			<network-id mcc="404" mnc="98"/>
  			<network-id mcc="405" mnc="51"/>
  			<network-id mcc="405" mnc="52"/>

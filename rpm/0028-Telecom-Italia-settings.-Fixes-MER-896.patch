@@ -10,10 +10,10 @@ MVNO or not, Noverca seems to have MNC of its own these days.
  1 file changed, 18 insertions(+), 13 deletions(-)
 
 diff --git a/serviceproviders.xml b/serviceproviders.xml
-index 37ac97f..59de829 100644
+index d702a04..337de80 100644
 --- a/serviceproviders.xml
 +++ b/serviceproviders.xml
-@@ -7891,14 +7891,14 @@ conceived.
+@@ -7892,14 +7892,14 @@ conceived.
  			</apn>
  		</gsm>
  	</provider>
@@ -30,7 +30,7 @@ index 37ac97f..59de829 100644
  				<dns>217.200.200.42</dns>
  				<dns>213.230.129.10</dns>
  			</apn>
-@@ -7910,23 +7910,28 @@ conceived.
+@@ -7911,23 +7911,28 @@ conceived.
  				<dns>213.230.155.94</dns>
  				<dns>213.230.130.222</dns>
  			</apn>

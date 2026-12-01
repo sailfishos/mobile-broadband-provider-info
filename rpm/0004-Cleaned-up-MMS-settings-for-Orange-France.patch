@@ -8,7 +8,7 @@ Subject: [PATCH] Cleaned up MMS settings for Orange France
  1 file changed, 1 insertion(+), 13 deletions(-)
 
 diff --git a/serviceproviders.xml b/serviceproviders.xml
-index f895924..9b08a66 100644
+index 9ecb398..631b6c1 100644
 --- a/serviceproviders.xml
 +++ b/serviceproviders.xml
 @@ -5326,6 +5326,7 @@ conceived.

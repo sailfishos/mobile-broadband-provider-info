@@ -8,10 +8,10 @@ Subject: [PATCH] Update of Kazakh and Kyrgyz operators. MER#902
  1 file changed, 17 insertions(+), 14 deletions(-)
 
 diff --git a/serviceproviders.xml b/serviceproviders.xml
-index b2ea3bc..d2787cc 100644
+index 3c22a67..c58dc5d 100644
 --- a/serviceproviders.xml
 +++ b/serviceproviders.xml
-@@ -8692,12 +8692,18 @@ conceived.
+@@ -8694,12 +8694,18 @@ conceived.
  				<plan type="postpaid"/>
  				<usage type="internet"/>
  			</apn>
@@ -31,7 +31,7 @@ index b2ea3bc..d2787cc 100644
  			<balance-check>
  				<ussd>*100#</ussd>
  			</balance-check>
-@@ -8998,13 +9004,20 @@ conceived.
+@@ -9000,13 +9006,20 @@ conceived.
  				<plan type="postpaid"/>
  				<usage type="internet"/>
  				<username>@internet.beeline</username>
@@ -55,7 +55,7 @@ index b2ea3bc..d2787cc 100644
  		<gsm>
  			<network-id mcc="401" mnc="02"/>
  			<apn value="internet">
-@@ -9030,16 +9043,6 @@ conceived.
+@@ -9032,16 +9045,6 @@ conceived.
  			</apn>
  		</gsm>
  	</provider>

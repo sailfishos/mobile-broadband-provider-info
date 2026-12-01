@@ -9,7 +9,7 @@ Subject: [PATCH] Noverca acquired by TIM S.p.A and now is a Full MVNO called
  1 file changed, 5 insertions(+), 5 deletions(-)
 
 diff --git a/serviceproviders.xml b/serviceproviders.xml
-index b5bca32..a286912 100644
+index 6c46da5..aa5a0db 100644
 --- a/serviceproviders.xml
 +++ b/serviceproviders.xml
 @@ -7931,17 +7931,17 @@ conceived.

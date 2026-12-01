@@ -8,10 +8,10 @@ Subject: [PATCH] Marocco providers update
  1 file changed, 14 insertions(+), 13 deletions(-)
 
 diff --git a/serviceproviders.xml b/serviceproviders.xml
-index e62427e..2739256 100644
+index 55f39d2..b20f7bd 100644
 --- a/serviceproviders.xml
 +++ b/serviceproviders.xml
-@@ -9555,18 +9555,19 @@ conceived.
+@@ -9606,18 +9606,19 @@ conceived.
  <country code="ma">
  	<name>Morocco</name>
  	<provider>
@@ -38,7 +38,7 @@ index e62427e..2739256 100644
  			</apn>
  			<apn value="Mmsiam">
  				<usage type="mms"/>
-@@ -9577,7 +9578,7 @@ conceived.
+@@ -9628,7 +9629,7 @@ conceived.
  		</gsm>
  	</provider>
  	<provider>
@@ -47,7 +47,7 @@ index e62427e..2739256 100644
  		<gsm>
  			<network-id mcc="604" mnc="00"/>
  			<apn value="internet1.meditel.ma">
-@@ -9596,7 +9597,7 @@ conceived.
+@@ -9647,7 +9648,7 @@ conceived.
  			</apn>
  			<apn value="mms.meditel.ma">
  				<usage type="mms"/>
@@ -56,7 +56,7 @@ index e62427e..2739256 100644
  				<username>MEDIMMS</username>
  				<password>MEDIMMS</password>
  				<mmsc>http://mms.meditel.ma:8088/mms</mmsc>
-@@ -9605,18 +9606,18 @@ conceived.
+@@ -9656,18 +9657,18 @@ conceived.
  		</gsm>
  	</provider>
  	<provider>

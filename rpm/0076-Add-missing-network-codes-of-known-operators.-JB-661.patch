@@ -14,7 +14,7 @@ not provisioned at all before.
  1 file changed, 24 insertions(+), 2 deletions(-)
 
 diff --git a/serviceproviders.xml b/serviceproviders.xml
-index 69bb555..bb567fd 100644
+index 90d7ef5..91391ca 100644
 --- a/serviceproviders.xml
 +++ b/serviceproviders.xml
 @@ -1009,6 +1009,8 @@ conceived.
@@ -127,7 +127,7 @@ index 69bb555..bb567fd 100644
  			<apn value="net.asiacell.com">
  				<plan type="postpaid"/>
  				<usage type="internet"/>
-@@ -9530,6 +9546,7 @@ conceived.
+@@ -9581,6 +9597,7 @@ conceived.
  		<name>LMT</name>
  		<gsm>
  			<network-id mcc="247" mnc="01"/>
@@ -135,7 +135,7 @@ index 69bb555..bb567fd 100644
  			<apn value="internet.lmt.lv">
  				<plan type="postpaid"/>
  				<usage type="internet"/>
-@@ -10225,6 +10242,7 @@ conceived.
+@@ -10276,6 +10293,7 @@ conceived.
  		<name>Telcel</name>
  		<gsm>
  			<network-id mcc="334" mnc="02"/>
@@ -143,7 +143,7 @@ index 69bb555..bb567fd 100644
  
  			<voicemail>*86</voicemail>
  			<balance-check>
-@@ -12277,6 +12295,8 @@ conceived.
+@@ -12328,6 +12346,8 @@ conceived.
  		<name>Vodafone</name>
  		<gsm>
  			<network-id mcc="268" mnc="01"/>
@@ -152,7 +152,7 @@ index 69bb555..bb567fd 100644
  			<voicemail>123</voicemail>
  			<balance-check>
  				<ussd>*#123#</ussd>
-@@ -13993,7 +14013,9 @@ conceived.
+@@ -14044,7 +14064,9 @@ conceived.
  	<provider>
  		<name>DTAC</name>
  		<gsm>
@@ -162,7 +162,7 @@ index 69bb555..bb567fd 100644
  			<apn value="www.dtac.co.th">
  				<plan type="postpaid"/>
  				<usage type="internet"/>
-@@ -15174,7 +15196,7 @@ conceived.
+@@ -15225,7 +15247,7 @@ conceived.
  			<network-id mcc="310" mnc="010"/>
  			<network-id mcc="310" mnc="011"/>
  			<network-id mcc="310" mnc="012"/>

@@ -21,7 +21,7 @@ from the Android entry and drop a display name based on the old one.
  1 file changed, 199 insertions(+), 98 deletions(-)
 
 diff --git a/serviceproviders.xml b/serviceproviders.xml
-index 420e10e..69bb555 100644
+index 2c0d93e..90d7ef5 100644
 --- a/serviceproviders.xml
 +++ b/serviceproviders.xml
 @@ -677,7 +677,7 @@ conceived.
@@ -502,7 +502,7 @@ index 420e10e..69bb555 100644
  				<usage type="internet"/>
  				<name>3 ITA</name>
  			</apn>
-@@ -8273,6 +8329,13 @@ conceived.
+@@ -8275,6 +8331,13 @@ conceived.
  				<dns>212.9.0.135</dns>
  				<dns>212.9.0.136</dns>
  			</apn>
@@ -516,7 +516,7 @@ index 420e10e..69bb555 100644
  		</gsm>
  	</provider>
  </country>
-@@ -8500,10 +8563,9 @@ conceived.
+@@ -8502,10 +8565,9 @@ conceived.
  			<network-id mcc="440" mnc="87"/>
  			<network-id mcc="440" mnc="99"/>
  
@@ -528,7 +528,7 @@ index 420e10e..69bb555 100644
  			</apn>
  			<apn value="mopera.net">
  				<plan type="postpaid"/>
-@@ -8640,14 +8702,15 @@ conceived.
+@@ -8642,14 +8704,15 @@ conceived.
  		<name>Airtel</name>
  		<gsm>
  			<network-id mcc="639" mnc="03"/>
@@ -548,7 +548,7 @@ index 420e10e..69bb555 100644
  			</apn>
  		</gsm>
  	</provider>
-@@ -8686,14 +8749,14 @@ conceived.
+@@ -8688,14 +8751,14 @@ conceived.
  		</gsm>
  	</provider>
  	<provider>
@@ -566,7 +566,7 @@ index 420e10e..69bb555 100644
  				<usage type="mms"/>
  				<name>yu MMS</name>
  				<mmsc>http://10.4.16.22/servlets/mms</mmsc>
-@@ -8865,6 +8928,11 @@ conceived.
+@@ -8867,6 +8930,11 @@ conceived.
  			<apn value="metfone">
  				<usage type="internet"/>
  			</apn>
@@ -578,7 +578,7 @@ index 420e10e..69bb555 100644
  		</gsm>
  	</provider>
  	<provider>
-@@ -9165,24 +9233,16 @@ conceived.
+@@ -9167,24 +9235,16 @@ conceived.
  		<name>MTC Touch</name>
  		<gsm>
  			<network-id mcc="415" mnc="03"/>
@@ -608,7 +608,7 @@ index 420e10e..69bb555 100644
  			</apn>
  		</gsm>
  	</provider>
-@@ -9276,7 +9336,7 @@ conceived.
+@@ -9327,7 +9387,7 @@ conceived.
  		<name>Hutch</name>
  		<gsm>
  			<network-id mcc="413" mnc="08"/>
@@ -617,7 +617,7 @@ index 420e10e..69bb555 100644
  				<plan type="postpaid"/>
  				<usage type="internet"/>
  			</apn>
-@@ -9439,6 +9499,11 @@ conceived.
+@@ -9490,6 +9550,11 @@ conceived.
  				<dns>85.94.224.1</dns>
  				<dns>85.94.224.2</dns>
  			</apn>
@@ -629,7 +629,7 @@ index 420e10e..69bb555 100644
  		</gsm>
  	</provider>
  	<provider>
-@@ -9760,7 +9825,7 @@ conceived.
+@@ -9811,7 +9876,7 @@ conceived.
  		<name>Airtel</name>
  		<gsm>
  			<network-id mcc="646" mnc="01"/>
@@ -638,7 +638,7 @@ index 420e10e..69bb555 100644
  				<plan type="prepaid"/>
  				<usage type="internet"/>
  			</apn>
-@@ -9770,11 +9835,9 @@ conceived.
+@@ -9821,11 +9886,9 @@ conceived.
  		<name>Orange</name>
  		<gsm>
  			<network-id mcc="646" mnc="02"/>
@@ -651,7 +651,7 @@ index 420e10e..69bb555 100644
  			</apn>
  			<apn value="orangemms">
  				<usage type="mms"/>
-@@ -11400,11 +11463,11 @@ conceived.
+@@ -11451,11 +11514,11 @@ conceived.
  		<name>Claro</name>
  		<gsm>
  			<network-id mcc="716" mnc="10"/>
@@ -666,7 +666,7 @@ index 420e10e..69bb555 100644
  			</apn>
  			<apn value="ba.amx">
  				<plan type="prepaid"/>
-@@ -11413,6 +11476,13 @@ conceived.
+@@ -11464,6 +11527,13 @@ conceived.
  				<username>amx</username>
  				<password>amx</password>
  			</apn>
@@ -680,7 +680,7 @@ index 420e10e..69bb555 100644
  		</gsm>
  	</provider>
  	<provider>
-@@ -12306,17 +12376,26 @@ conceived.
+@@ -12357,17 +12427,26 @@ conceived.
  				<username>tigo</username>
  				<password>tigo</password>
  			</apn>
@@ -708,7 +708,7 @@ index 420e10e..69bb555 100644
  		</gsm>
  	</provider>
  </country>
-@@ -13138,6 +13217,11 @@ conceived.
+@@ -13189,6 +13268,11 @@ conceived.
  				<plan type="postpaid"/>
  				<usage type="internet"/>
  			</apn>
@@ -720,7 +720,7 @@ index 420e10e..69bb555 100644
  		</gsm>
  	</provider>
  </country>
-@@ -13791,6 +13875,11 @@ conceived.
+@@ -13842,6 +13926,11 @@ conceived.
  				<plan type="postpaid"/>
  				<usage type="internet"/>
  			</apn>
@@ -732,7 +732,7 @@ index 420e10e..69bb555 100644
  		</gsm>
  	</provider>
  	<provider>
-@@ -13802,6 +13891,11 @@ conceived.
+@@ -13853,6 +13942,11 @@ conceived.
  				<usage type="internet"/>
  				<name>Internet</name>
  			</apn>
@@ -744,7 +744,7 @@ index 420e10e..69bb555 100644
  		</gsm>
  	</provider>
  </country>
-@@ -14667,7 +14761,7 @@ conceived.
+@@ -14718,7 +14812,7 @@ conceived.
  		<name>MTN</name>
  		<gsm>
  			<network-id mcc="641" mnc="10"/>
@@ -753,7 +753,7 @@ index 420e10e..69bb555 100644
  				<plan type="postpaid"/>
  				<usage type="internet"/>
  				<dns>193.108.252.50</dns>
-@@ -16022,14 +16116,14 @@ conceived.
+@@ -16091,14 +16185,14 @@ conceived.
  <country code="uy">
  	<name>Uruguay</name>
  	<provider>
@@ -771,7 +771,7 @@ index 420e10e..69bb555 100644
  				<dns>200.40.30.245</dns>
  				<dns>200.40.220.245</dns>
  			</apn>
-@@ -16059,12 +16153,10 @@ conceived.
+@@ -16128,12 +16222,10 @@ conceived.
  		<name>Claro</name>
  		<gsm>
  			<network-id mcc="748" mnc="10"/>
@@ -785,7 +785,7 @@ index 420e10e..69bb555 100644
  			</apn>
  			<apn value="internet.ctimovil.com.uy">
  				<plan type="postpaid"/>
-@@ -16073,13 +16165,10 @@ conceived.
+@@ -16142,13 +16234,10 @@ conceived.
  				<username>ctiweb</username>
  				<password>ctiweb999</password>
  			</apn>
@@ -801,7 +801,7 @@ index 420e10e..69bb555 100644
  			</apn>
  		</gsm>
  	</provider>
-@@ -16125,6 +16214,13 @@ conceived.
+@@ -16194,6 +16283,13 @@ conceived.
  				<username>beeline</username>
  				<password>beeline</password>
  			</apn>
@@ -815,7 +815,7 @@ index 420e10e..69bb555 100644
  		</gsm>
  	</provider>
  	<provider>
-@@ -16135,6 +16231,11 @@ conceived.
+@@ -16204,6 +16300,11 @@ conceived.
  				<username/>
  				<password/>
  			</apn>
@@ -827,7 +827,7 @@ index 420e10e..69bb555 100644
  		</gsm>
  	</provider>
  	<provider>
-@@ -16425,7 +16526,7 @@ conceived.
+@@ -16494,7 +16595,7 @@ conceived.
  			<balance-top-up>
  				<ussd replacement="CODE">*100*01*CODE#</ussd>
  			</balance-top-up>

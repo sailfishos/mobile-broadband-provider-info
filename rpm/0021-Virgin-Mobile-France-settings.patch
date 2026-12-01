@@ -8,7 +8,7 @@ Subject: [PATCH] Virgin Mobile (France) settings
  1 file changed, 16 insertions(+)
 
 diff --git a/serviceproviders.xml b/serviceproviders.xml
-index 5109bfd..45b99dc 100644
+index e011838..c846ca3 100644
 --- a/serviceproviders.xml
 +++ b/serviceproviders.xml
 @@ -5591,6 +5591,22 @@ conceived.

@@ -8,7 +8,7 @@ Subject: [PATCH] Added MMS settings for Vodafone UK
  1 file changed, 8 insertions(+)
 
 diff --git a/serviceproviders.xml b/serviceproviders.xml
-index da9c3e1..e825617 100644
+index 56b58ec..bb0ce03 100644
 --- a/serviceproviders.xml
 +++ b/serviceproviders.xml
 @@ -5874,6 +5874,14 @@ conceived.

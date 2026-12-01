@@ -8,7 +8,7 @@ Subject: [PATCH] MMS settings for EMT Estonia
  1 file changed, 1 insertion(+), 10 deletions(-)
 
 diff --git a/serviceproviders.xml b/serviceproviders.xml
-index 165ed1d..77ce42c 100644
+index 5dece2d..2374d01 100644
 --- a/serviceproviders.xml
 +++ b/serviceproviders.xml
 @@ -4401,16 +4401,7 @@ conceived.

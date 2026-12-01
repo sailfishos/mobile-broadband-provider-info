@@ -9,10 +9,10 @@ Otvarta and UPS Polska added to Polish providers section
  1 file changed, 32 insertions(+)
 
 diff --git a/serviceproviders.xml b/serviceproviders.xml
-index 55cabe2..77163d5 100644
+index 806e8e5..8340422 100644
 --- a/serviceproviders.xml
 +++ b/serviceproviders.xml
-@@ -12042,6 +12042,38 @@ conceived.
+@@ -12093,6 +12093,38 @@ conceived.
  			</apn>
  		</gsm>
  	</provider>

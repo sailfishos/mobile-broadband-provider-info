@@ -8,10 +8,10 @@ Subject: [PATCH] Remove Polish mobile network Cyfrowy Polsat
  1 file changed, 20 deletions(-)
 
 diff --git a/serviceproviders.xml b/serviceproviders.xml
-index 0f74755..5a6c9aa 100644
+index 614ee0c..74eed6e 100644
 --- a/serviceproviders.xml
 +++ b/serviceproviders.xml
-@@ -11777,22 +11777,6 @@ conceived.
+@@ -11828,22 +11828,6 @@ conceived.
  			</apn>
  		</gsm>
  	</provider>
@@ -34,7 +34,7 @@ index 0f74755..5a6c9aa 100644
  	<provider primary="true">
  		<name>aero2</name>
  		<gsm>
-@@ -11816,10 +11800,6 @@ conceived.
+@@ -11867,10 +11851,6 @@ conceived.
  				<password>internet</password>
  			</apn>
  		</gsm>

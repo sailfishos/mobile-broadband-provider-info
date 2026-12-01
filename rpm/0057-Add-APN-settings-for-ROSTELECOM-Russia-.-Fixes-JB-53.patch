@@ -9,10 +9,10 @@ Rostelecom is a Tele2 RU -based MVNO.
  1 file changed, 22 insertions(+), 1 deletion(-)
 
 diff --git a/serviceproviders.xml b/serviceproviders.xml
-index 8221368..efe90a6 100644
+index 64bbe77..fac7c1f 100644
 --- a/serviceproviders.xml
 +++ b/serviceproviders.xml
-@@ -12744,7 +12744,7 @@ conceived.
+@@ -12795,7 +12795,7 @@ conceived.
  			</apn>
  		</gsm>
  	</provider>
@@ -21,7 +21,7 @@ index 8221368..efe90a6 100644
  		<name>Tele2</name>
  		<name xml:lang="ru">Теле2</name>
  		<gsm>
-@@ -12796,6 +12796,27 @@ conceived.
+@@ -12847,6 +12847,27 @@ conceived.
  			</apn>
  		</gsm>
  	</provider>

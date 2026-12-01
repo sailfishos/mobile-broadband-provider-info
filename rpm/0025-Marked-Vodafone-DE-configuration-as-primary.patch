@@ -9,7 +9,7 @@ O.tel.o, BildMobil etc. are MVNO's on Vodafone network
  1 file changed, 3 insertions(+), 2 deletions(-)
 
 diff --git a/serviceproviders.xml b/serviceproviders.xml
-index 9fd4970..7429cd3 100644
+index 896418e..02b781d 100644
 --- a/serviceproviders.xml
 +++ b/serviceproviders.xml
 @@ -3775,7 +3775,7 @@ conceived.

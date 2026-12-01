@@ -9,10 +9,10 @@ AT&T has been marked as the primary provider. They share MNC with Cricket.
  1 file changed, 2 insertions(+), 1 deletion(-)
 
 diff --git a/serviceproviders.xml b/serviceproviders.xml
-index f73eced..653d929 100644
+index db1ec7b..1e6d742 100644
 --- a/serviceproviders.xml
 +++ b/serviceproviders.xml
-@@ -14642,7 +14642,7 @@ conceived.
+@@ -14694,7 +14694,7 @@ conceived.
  			<callee type="fire-brigade"/>
  		</emergency-number>
  	</emergency-numbers>
@@ -21,7 +21,7 @@ index f73eced..653d929 100644
  		<name>AT&amp;T</name>
  		<gsm>
  			<network-id mcc="310" mnc="030"/>
-@@ -14707,6 +14707,7 @@ conceived.
+@@ -14759,6 +14759,7 @@ conceived.
  		<name>Cricket Wireless</name>
  		<gsm>
  			<network-id mcc="310" mnc="150"/>
