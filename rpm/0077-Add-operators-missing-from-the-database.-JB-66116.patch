@@ -16,7 +16,7 @@ down, and operators we already list under the same name are left out.
  1 file changed, 489 insertions(+)
 
 diff --git a/serviceproviders.xml b/serviceproviders.xml
-index bb567fd..bbfc686 100644
+index 91391ca..ac6c1b5 100644
 --- a/serviceproviders.xml
 +++ b/serviceproviders.xml
 @@ -149,6 +149,21 @@ conceived.
@@ -321,7 +321,7 @@ index bb567fd..bbfc686 100644
  </country>
  
  <country code="ir">
-@@ -9262,6 +9459,24 @@ conceived.
+@@ -9264,6 +9461,24 @@ conceived.
  			</apn>
  		</gsm>
  	</provider>
@@ -346,7 +346,7 @@ index bb567fd..bbfc686 100644
  </country>
  
  <country code="li">
-@@ -9276,6 +9491,21 @@ conceived.
+@@ -9327,6 +9542,21 @@ conceived.
  			</apn>
  		</gsm>
  	</provider>
@@ -368,7 +368,7 @@ index bb567fd..bbfc686 100644
  </country>
  
  <country code="lc">
-@@ -9380,6 +9610,19 @@ conceived.
+@@ -9431,6 +9661,19 @@ conceived.
  	</provider>
  </country>
  
@@ -388,7 +388,7 @@ index bb567fd..bbfc686 100644
  <country code="ls">
  	<name>Lesotho</name>
  	<provider>
-@@ -10033,6 +10276,20 @@ conceived.
+@@ -10084,6 +10327,20 @@ conceived.
  		<name>China Telecom</name>
  		<cdma/>
  	</provider>
@@ -409,7 +409,7 @@ index bb567fd..bbfc686 100644
  </country>
  
  <country code="mk">
-@@ -10426,6 +10683,25 @@ conceived.
+@@ -10477,6 +10734,25 @@ conceived.
  			</apn>
  		</gsm>
  	</provider>
@@ -435,7 +435,7 @@ index bb567fd..bbfc686 100644
  </country>
  
  <country code="mz">
-@@ -11531,6 +11807,20 @@ conceived.
+@@ -11582,6 +11858,20 @@ conceived.
  			</apn>
  		</gsm>
  	</provider>
@@ -456,7 +456,7 @@ index bb567fd..bbfc686 100644
  </country>
  
  <country code="pf">
-@@ -12215,6 +12505,24 @@ conceived.
+@@ -12266,6 +12556,24 @@ conceived.
  
  </country>
  
@@ -481,7 +481,7 @@ index bb567fd..bbfc686 100644
  <country code="pt">
  	<name>Portugal</name>
  	<provider>
-@@ -12529,6 +12837,19 @@ conceived.
+@@ -12580,6 +12888,19 @@ conceived.
  			</apn>
  		</gsm>
  	</provider>
@@ -501,7 +501,7 @@ index bb567fd..bbfc686 100644
  </country>
  
  <country code="ro">
-@@ -12644,6 +12965,23 @@ conceived.
+@@ -12695,6 +13016,23 @@ conceived.
  		</gsm>
  	</provider>
  
@@ -525,7 +525,7 @@ index bb567fd..bbfc686 100644
  </country>
  
  <country code="rs">
-@@ -13666,6 +14004,15 @@ conceived.
+@@ -13717,6 +14055,15 @@ conceived.
  			</apn>
  		</gsm>
  	</provider>
@@ -541,7 +541,7 @@ index bb567fd..bbfc686 100644
  </country>
  
  <country code="si">
-@@ -13968,6 +14315,24 @@ conceived.
+@@ -14019,6 +14366,24 @@ conceived.
  	</provider>
  </country>
  
@@ -566,7 +566,7 @@ index bb567fd..bbfc686 100644
  <country code="th">
  	<name>Thailand</name>
  	<provider>
-@@ -14066,6 +14431,25 @@ conceived.
+@@ -14117,6 +14482,25 @@ conceived.
  			</apn>
  		</gsm>
  	</provider>
@@ -592,7 +592,7 @@ index bb567fd..bbfc686 100644
  </country>
  
  <country code="tj">
-@@ -14499,6 +14883,29 @@ conceived.
+@@ -14550,6 +14934,29 @@ conceived.
  		<name xml:lang="zh">亞太電信 (亞太行動寬頻電信)</name>
  		<cdma/>
  	</provider>
@@ -622,7 +622,7 @@ index bb567fd..bbfc686 100644
  </country>
  
  <country code="tz">
-@@ -16133,6 +16540,88 @@ conceived.
+@@ -16202,6 +16609,88 @@ conceived.
  			</apn>
  		</gsm>
  	</provider>

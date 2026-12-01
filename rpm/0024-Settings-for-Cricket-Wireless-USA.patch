@@ -8,10 +8,10 @@ Subject: [PATCH] Settings for Cricket Wireless (USA)
  1 file changed, 17 insertions(+)
 
 diff --git a/serviceproviders.xml b/serviceproviders.xml
-index ae99163..9fd4970 100644
+index 1add48f..896418e 100644
 --- a/serviceproviders.xml
 +++ b/serviceproviders.xml
-@@ -14681,6 +14681,23 @@ conceived.
+@@ -14733,6 +14733,23 @@ conceived.
  			</apn>
  		</gsm>
  	</provider>

@@ -8,10 +8,10 @@ Subject: [PATCH] Update Tele2 Sweden internet and MMS settings
  1 file changed, 2 insertions(+), 8 deletions(-)
 
 diff --git a/serviceproviders.xml b/serviceproviders.xml
-index 35eed0c..ae99163 100644
+index 4d95cff..1add48f 100644
 --- a/serviceproviders.xml
 +++ b/serviceproviders.xml
-@@ -13041,18 +13041,12 @@ conceived.
+@@ -13093,18 +13093,12 @@ conceived.
  				<dtmf>211</dtmf>
  			</balance-check>
  

@@ -8,7 +8,7 @@ Subject: [PATCH] Added missing MNC for China Mobile. Contributes to MER#902
  1 file changed, 1 insertion(+)
 
 diff --git a/serviceproviders.xml b/serviceproviders.xml
-index 10ed259..5d14220 100644
+index 84cc539..6ef6df7 100644
 --- a/serviceproviders.xml
 +++ b/serviceproviders.xml
 @@ -3029,6 +3029,7 @@ conceived.

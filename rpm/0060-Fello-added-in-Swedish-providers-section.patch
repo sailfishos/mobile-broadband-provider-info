@@ -9,10 +9,10 @@ Fello added in Swedish providers section
  1 file changed, 19 insertions(+)
 
 diff --git a/serviceproviders.xml b/serviceproviders.xml
-index 5a6c9aa..55cabe2 100644
+index 74eed6e..806e8e5 100644
 --- a/serviceproviders.xml
 +++ b/serviceproviders.xml
-@@ -13339,6 +13339,25 @@ conceived.
+@@ -13390,6 +13390,25 @@ conceived.
  			</apn>
  		</gsm>
  	</provider>

@@ -8,7 +8,7 @@ Subject: [PATCH] update for georgian providers
  1 file changed, 41 insertions(+), 1 deletion(-)
 
 diff --git a/serviceproviders.xml b/serviceproviders.xml
-index 06b00f8..cda4cf5 100644
+index 4727fa8..3d3b236 100644
 --- a/serviceproviders.xml
 +++ b/serviceproviders.xml
 @@ -6039,12 +6039,52 @@ conceived.

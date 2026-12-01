@@ -8,7 +8,7 @@ Subject: [PATCH] Updated settings for 3 UK. MER#902
  1 file changed, 8 insertions(+), 5 deletions(-)
 
 diff --git a/serviceproviders.xml b/serviceproviders.xml
-index 59de829..f73eced 100644
+index 337de80..db1ec7b 100644
 --- a/serviceproviders.xml
 +++ b/serviceproviders.xml
 @@ -5977,17 +5977,20 @@ conceived.

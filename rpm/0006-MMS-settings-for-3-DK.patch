@@ -8,7 +8,7 @@ Subject: [PATCH] MMS settings for 3 DK
  1 file changed, 6 insertions(+)
 
 diff --git a/serviceproviders.xml b/serviceproviders.xml
-index ee51ea7..165ed1d 100644
+index 5baeada..5dece2d 100644
 --- a/serviceproviders.xml
 +++ b/serviceproviders.xml
 @@ -3983,6 +3983,12 @@ conceived.

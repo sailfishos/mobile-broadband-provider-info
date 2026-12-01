@@ -8,7 +8,7 @@ Subject: [PATCH] azeri providers update
  1 file changed, 17 insertions(+), 11 deletions(-)
 
 diff --git a/serviceproviders.xml b/serviceproviders.xml
-index cda4cf5..5163696 100644
+index 3d3b236..2818ab0 100644
 --- a/serviceproviders.xml
 +++ b/serviceproviders.xml
 @@ -1200,23 +1200,31 @@ conceived.

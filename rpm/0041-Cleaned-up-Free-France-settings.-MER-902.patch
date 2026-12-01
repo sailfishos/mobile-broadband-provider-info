@@ -8,7 +8,7 @@ Subject: [PATCH] Cleaned up Free (France) settings. MER#902
  1 file changed, 4 insertions(+), 12 deletions(-)
 
 diff --git a/serviceproviders.xml b/serviceproviders.xml
-index 3230b8e..e58aa60 100644
+index b87f26f..c83dffe 100644
 --- a/serviceproviders.xml
 +++ b/serviceproviders.xml
 @@ -5292,9 +5292,9 @@ conceived.

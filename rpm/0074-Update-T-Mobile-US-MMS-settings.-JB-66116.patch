@@ -13,10 +13,10 @@ works on device; ofono would otherwise use IPv4 only for MMS.
  1 file changed, 3 insertions(+), 4 deletions(-)
 
 diff --git a/serviceproviders.xml b/serviceproviders.xml
-index 76af062..420e10e 100644
+index 16fa200..2c0d93e 100644
 --- a/serviceproviders.xml
 +++ b/serviceproviders.xml
-@@ -14947,12 +14947,11 @@ conceived.
+@@ -14998,12 +14998,11 @@ conceived.
  				<usage type="internet"/>
  				<name>Internet with VPN (old)</name>
  			</apn>

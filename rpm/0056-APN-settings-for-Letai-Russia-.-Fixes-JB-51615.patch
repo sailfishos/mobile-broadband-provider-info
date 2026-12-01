@@ -9,10 +9,10 @@ Added APN settings and MCC/MNC identifiers for network operator "Letai".
  1 file changed, 17 insertions(+)
 
 diff --git a/serviceproviders.xml b/serviceproviders.xml
-index d2787cc..8221368 100644
+index c58dc5d..64bbe77 100644
 --- a/serviceproviders.xml
 +++ b/serviceproviders.xml
-@@ -12813,6 +12813,23 @@ conceived.
+@@ -12864,6 +12864,23 @@ conceived.
  			</apn>
  		</gsm>
  	</provider>

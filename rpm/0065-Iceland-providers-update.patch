@@ -9,7 +9,7 @@ Iceland providers update
  1 file changed, 2 insertions(+), 2 deletions(-)
 
 diff --git a/serviceproviders.xml b/serviceproviders.xml
-index 5163696..e62427e 100644
+index 2818ab0..55f39d2 100644
 --- a/serviceproviders.xml
 +++ b/serviceproviders.xml
 @@ -7891,7 +7891,7 @@ conceived.

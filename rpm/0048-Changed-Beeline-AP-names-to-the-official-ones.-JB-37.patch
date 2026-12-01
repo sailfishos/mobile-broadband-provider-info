@@ -8,10 +8,10 @@ Subject: [PATCH] Changed Beeline AP names to the official ones. JB#37626
  1 file changed, 1 insertion(+), 2 deletions(-)
 
 diff --git a/serviceproviders.xml b/serviceproviders.xml
-index 6085493..d60e20a 100644
+index cc8623a..fabc556 100644
 --- a/serviceproviders.xml
 +++ b/serviceproviders.xml
-@@ -12635,8 +12635,7 @@ conceived.
+@@ -12686,8 +12686,7 @@ conceived.
  			<apn value="home.beeline.ru">
  				<plan type="postpaid"/>
  				<usage type="internet"/>

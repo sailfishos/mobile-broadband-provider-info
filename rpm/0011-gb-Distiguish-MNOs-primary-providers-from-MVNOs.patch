@@ -9,7 +9,7 @@ Checked from http://www.ofcom.org.uk/static/numbering/#mnc
  1 file changed, 6 insertions(+), 5 deletions(-)
 
 diff --git a/serviceproviders.xml b/serviceproviders.xml
-index de870e7..e6e0eb8 100644
+index 6917eb4..e39b729 100644
 --- a/serviceproviders.xml
 +++ b/serviceproviders.xml
 @@ -5594,7 +5594,7 @@ conceived.

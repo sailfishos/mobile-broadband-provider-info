@@ -8,7 +8,7 @@ Subject: [PATCH] Updated settings for CSL Hong Kong
  1 file changed, 3 insertions(+), 14 deletions(-)
 
 diff --git a/serviceproviders.xml b/serviceproviders.xml
-index e6e0eb8..59518be 100644
+index e39b729..9048d9a 100644
 --- a/serviceproviders.xml
 +++ b/serviceproviders.xml
 @@ -6392,11 +6392,10 @@ conceived.

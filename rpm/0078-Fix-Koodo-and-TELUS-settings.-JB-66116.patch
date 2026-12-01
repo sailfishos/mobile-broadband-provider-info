@@ -12,7 +12,7 @@ Add network code 302 221 also for TELUS.
  1 file changed, 6 insertions(+), 1 deletion(-)
 
 diff --git a/serviceproviders.xml b/serviceproviders.xml
-index bbfc686..9a57a81 100644
+index ac6c1b5..f9d9879 100644
 --- a/serviceproviders.xml
 +++ b/serviceproviders.xml
 @@ -2554,6 +2554,7 @@ conceived.

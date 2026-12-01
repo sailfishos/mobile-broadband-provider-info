@@ -8,10 +8,10 @@ Subject: [PATCH] Airtel India MMS APN settings added
  1 file changed, 7 insertions(+)
 
 diff --git a/serviceproviders.xml b/serviceproviders.xml
-index 936d25e..c7b3d52 100644
+index 27eb1ae..1efd722 100644
 --- a/serviceproviders.xml
 +++ b/serviceproviders.xml
-@@ -7466,9 +7466,16 @@ conceived.
+@@ -7467,9 +7467,16 @@ conceived.
  			<apn value="airtelgprs.com">
  				<plan type="postpaid"/>
  				<usage type="internet"/>

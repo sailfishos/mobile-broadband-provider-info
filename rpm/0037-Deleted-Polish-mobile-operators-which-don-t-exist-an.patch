@@ -14,10 +14,10 @@ Aster is no more.
  1 file changed, 12 deletions(-)
 
 diff --git a/serviceproviders.xml b/serviceproviders.xml
-index 6881c49..642dedf 100644
+index 3c2c5dd..68d4cb1 100644
 --- a/serviceproviders.xml
 +++ b/serviceproviders.xml
-@@ -11780,12 +11780,6 @@ conceived.
+@@ -11831,12 +11831,6 @@ conceived.
  				<mmsc>http://mms.fmgmobile.pl:8002/</mmsc>
  				<mmsproxy>212.2.96.16:8080</mmsproxy>
  			</apn>
@@ -30,7 +30,7 @@ index 6881c49..642dedf 100644
  			<apn value="mms.mobile.pl">
  				<usage type="mms"/>
  				<name>mBank mobile MMS</name>
-@@ -11794,12 +11788,6 @@ conceived.
+@@ -11845,12 +11839,6 @@ conceived.
  				<mmsc>http://mms.mobile.pl:8080</mmsc>
  				<mmsproxy>212.2.96.16:8080</mmsproxy>
  			</apn>

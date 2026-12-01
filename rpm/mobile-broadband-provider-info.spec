@@ -1,6 +1,6 @@
 Name:       mobile-broadband-provider-info
 Summary:    Mobile Broadband Dataprovider Database
-Version:    20251101
+Version:    20261111
 Release:    1
 License:    Public Domain
 BuildArch:  noarch

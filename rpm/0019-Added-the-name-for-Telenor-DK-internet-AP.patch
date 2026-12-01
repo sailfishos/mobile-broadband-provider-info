@@ -8,7 +8,7 @@ Subject: [PATCH] Added the name for Telenor DK internet AP
  1 file changed, 1 insertion(+)
 
 diff --git a/serviceproviders.xml b/serviceproviders.xml
-index c7b3d52..dcda0d2 100644
+index 1efd722..90eb379 100644
 --- a/serviceproviders.xml
 +++ b/serviceproviders.xml
 @@ -4056,6 +4056,7 @@ conceived.
