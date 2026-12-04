@@ -90,6 +90,7 @@ Patch0075: 0075-Update-operator-APN-settings-from-Android-APN-data.-.patch
 Patch0076: 0076-Add-missing-network-codes-of-known-operators.-JB-661.patch
 Patch0077: 0077-Add-operators-missing-from-the-database.-JB-66116.patch
 Patch0078: 0078-Fix-Koodo-and-TELUS-settings.-JB-66116.patch
+Patch0079: 0079-Prefer-SFR-default-Internet-and-MMS-settings.patch
 
 %description
 This package contains mobile broadband settings for different service providers

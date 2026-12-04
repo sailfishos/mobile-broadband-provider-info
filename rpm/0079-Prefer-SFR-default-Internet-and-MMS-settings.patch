@@ -1,0 +1,48 @@
+Subject: [PATCH] Prefer SFR default Internet and MMS settings
+
+SFR and several MVNO entries share 208/10. Without a SIM provider name,
+Sailfish oFono selects the first matching profile of each type, resulting
+in Lebara Internet and Prixtel Orange MMS settings for an SFR SIM.
+
+Mark SFR as the primary provider for fallback selection. Move sl2sfr to
+the first Internet position and use the official SFR webphone name so
+SPN matching also ranks it ahead of the legacy Internet profiles.
+The existing SFR MMS profile already uses the correct settings.
+
+Settings: https://assistance.sfr.fr/tel-mobile/utilisation-param/parametrer-apn-sfr-mobile.html
+
+--- a/serviceproviders.xml
++++ b/serviceproviders.xml
+@@ -5610,7 +5610,7 @@
+ 			</apn>
+ 		</gsm>
+ 	</provider>
+-	<provider>
++	<provider primary="true">
+ 		<name>SFR</name>
+ 		<gsm>
+ 			<!-- http://assistance.sfr.fr/internet-partout/Mobile/difference-wap-web/fc-2302-62196 -->
+@@ -5625,6 +5625,11 @@
+ 				<dtmf>950</dtmf>
+ 			</balance-check>
+ 
++			<apn value="sl2sfr">
++				<plan type="postpaid"/>
++				<usage type="internet"/>
++				<name>SFR webphone</name>
++			</apn>
+ 			<apn value="websfr">
+ 				<plan type="postpaid"/>
+ 				<usage type="internet"/>
+@@ -5653,11 +5658,6 @@
+ 				<name>Mobile Broadband</name>
+ 				<dns>172.20.2.10</dns>
+ 				<dns>172.20.2.39</dns>
+-			</apn>
+-			<apn value="sl2sfr">
+-				<plan type="postpaid"/>
+-				<usage type="internet"/>
+-				<name>Full Internet (Webphone)</name>
+ 			</apn>
+ 			<apn value="internetneuf">
+ 				<plan type="postpaid"/>
