@@ -1,0 +1,37 @@
+Subject: [PATCH] Prefer Bouygues consumer Internet settings
+
+The business a2bouygtel.com profile precedes the consumer profile. When
+provider-name matching gives them equal priority, Sailfish oFono selects
+that business APN even for ordinary Bouygues and B&YOU subscriptions.
+
+Move the existing mmsbouygtel.com Internet profile first. Retain all
+business alternatives and the existing MMS settings.
+
+--- a/serviceproviders.xml
++++ b/serviceproviders.xml
+@@ -5417,6 +5417,12 @@
+ 				<dtmf>630</dtmf>
+ 			</balance-check>
+ 
++			<apn value="mmsbouygtel.com">
++				<plan type="postpaid"/>
++				<usage type="internet"/>
++				<name>Forfait Data</name>
++				<dns>62.201.129.99</dns>
++			</apn>
+ 			<apn value="a2bouygtel.com">
+ 				<plan type="postpaid"/>
+ 				<usage type="internet"/>
+@@ -5430,12 +5436,6 @@
+ 				<dns>62.201.129.99</dns>
+ 			</apn>
+ 			<apn value="ebouygtel.com">
+-				<plan type="postpaid"/>
+-				<usage type="internet"/>
+-				<name>Forfait Data</name>
+-				<dns>62.201.129.99</dns>
+-			</apn>
+-			<apn value="mmsbouygtel.com">
+ 				<plan type="postpaid"/>
+ 				<usage type="internet"/>
+ 				<name>Forfait Data</name>
